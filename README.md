@@ -3,6 +3,9 @@
 **Python · SQL · Power BI · Task Scheduler · Power BI Gateway**
 
 An automated analytics pipeline that scrapes Egyptian Exchange (EGX) market data, cleans it in SQL, and feeds **two Power BI dashboards that refresh daily with zero manual work**.
+## Dashboard
+
+**Market Overview — 197 companies, market breadth 19.29%**
 
 ## How it works
 1. **Python web scraping** collects the day's EGX market data
